@@ -5,7 +5,6 @@ class Solution {
             set.add(x);
         }
         for(int x : set){
-           // int c = 0;
             int sum = 0;
             int z = x;
             while(x > 0){
